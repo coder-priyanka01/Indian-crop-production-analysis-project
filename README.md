@@ -1,115 +1,140 @@
-Crop Production Analytics Using Python, SQL, NumPy & Pandas
-A data-driven analysis of Indian crop production trends using Python, SQL, and Power BI.
+# 🇮🇳 Indian Crop Production Analysis
 
-Project Overview: 
-This project focuses on analyzing large-scale agricultural data collected from Indian districts and states over multiple years.
-The aim is to understand production trends, state-wise performance, and correlation between different crops using data analytics techniques.
+An exploratory data analysis project focused on understanding India's agricultural production patterns using Python, SQL, NumPy, Pandas and data visualization techniques.
 
-The dataset contains detailed information about crop yields (in 1000 tons), spanning several decades and multiple crop categories such as Rice, Wheat, Maize, Sugarcane, Cotton, and Pulses.
+## 📌 Project Overview
 
-🎯Objectives
+This project analyzes district-level agricultural data across India to explore crop production trends, state-wise performance, yearly variations and relationships between different crops.
 
-. To explore and clean real-world agricultural data.
+Using the ICRISAT District-Level Dataset, the project examines major crops such as Rice, Wheat, Maize, Sugarcane and Cotton to identify meaningful agricultural patterns and insights.
 
-. To identify top-performing crops and states across India.
+## 🎯 Key Objectives
 
-. To understand yearly production trends and regional variations.
+- Analyze historical crop production trends across India.
+- Identify top-performing states for major crops.
+- Compare crop production across different years.
+- Study relationships and correlations between crops.
+- Explore crop area, production and yield patterns.
+- Perform statistical analysis and identify potential outliers.
+- Create visualizations to communicate agricultural insights.
 
-. To detect outliers, correlations, and variances between different crop productions.
+## 📂 Dataset
 
-. To visualize results using Matplotlib, Seaborn, and Power BI dashboards.
+**Dataset:** ICRISAT District-Level Data
 
-🧰 Tech Stack & Tools Used:
-Category	Tools / Libraries
-Programming Language	Python
-Libraries Used	Pandas, NumPy, Matplotlib, Seaborn
-Database	MySQL
-Visualization	Power BI, Matplotlib
-IDE / Environment	VS Code, Jupyter Notebook
-Version Control	GitHub
+- **Records:** 12,418 rows
+- **Columns:** 80
+- **Coverage:** District-level agricultural data across multiple years
+- **Key information:** State, district, year, crop area, production and yield.
 
-🔍 Data Source
-Dataset Name: ICRISAT District-Level Data
-Format: CSV
-Size: Large, multi-column dataset (districts × crops × years)
-Description: Contains crop production data (in 1000 tons) for major Indian crops, categorized by state, district, and year.
+The dataset includes agricultural information for crops such as Rice, Wheat, Maize, Sugarcane and Cotton, along with fruits, vegetables and other categories.
 
-⚠️ Note:  
-Detailed result files and full-resolution visualizations are excluded due to
-GitHub file size limitations. Only sample outputs are shown.
+## 🛠️ Data Analysis & Methodology
 
-🧮 Data Cleaning & Processing
+### 1. Data Cleaning and Preparation
+- Loaded and explored the dataset using Pandas.
+- Checked missing values and data types.
+- Applied numerical conversions where required.
+- Used missing-value handling techniques.
+- Identified potential outliers using the IQR method.
 
-. Data was preprocessed using Pandas and NumPy:
+### 2. Exploratory Data Analysis
+- Calculated mean, median, variance and standard deviation.
+- Analyzed total and average crop production.
+- Compared yearly production patterns.
+- Identified leading states for selected crops.
+- Examined relationships between crop production variables.
 
-. Handled missing values using dropna() and fillna()
+### 3. SQL Analysis
+Used MySQL queries to explore agricultural data, including:
 
-. Converted data types for numerical columns
+- Crop production summaries.
+- Year-wise production analysis.
+- Top crop and state comparisons.
+- Crop area versus production analysis.
+- State and year-based aggregation.
 
-. Detected and removed outliers using the Interquartile Range (IQR) method
+### 4. Data Visualization
+Created visualizations using Matplotlib and Seaborn:
 
-. Computed summary statistics using describe(), mean(), and variance()
+- Year-wise crop production trends.
+- State-wise production comparisons.
+- Crop correlation heatmaps.
+- Crop production distribution plots.
+- Top 10 rice-producing states.
+- State-wise crop production heatmaps.
 
-. Established relational queries using MySQL
+## 📊 Key Insights
 
-📊 Analysis & Insights
-1. Crop Trends
+- Compared production patterns of major crops such as Rice, Wheat and Maize.
+- Explored differences in agricultural production across Indian states.
+- Analyzed historical changes in crop production over the years.
+- Examined correlations between selected crop production variables.
+- Studied variations in production using statistical measures.
 
-. Rice and Wheat dominate India’s total food grain output.
+## 💻 Tech Stack
 
-. Maize and Sugarcane production have risen steadily in southern states.
+| Category | Tools & Technologies |
+|---|---|
+| Programming Language | Python |
+| Data Analysis | Pandas, NumPy |
+| Data Visualization | Matplotlib, Seaborn |
+| Database | MySQL |
+| Environment | Jupyter Notebook |
+| Dataset | ICRISAT District-Level Data |
+| Version Control | Git & GitHub |
 
-2. State-Level Highlights
+## 📁 Project Structure
 
-. Punjab, Haryana, and Uttar Pradesh lead in Rice & Wheat.
+```text
+Indian-crop-production-analysis-project/
+│
+├── CropData.ipynb
+├── ICRISAT-District Level Data.csv
+├── Sql query.sql
+└── README.md
+```
 
-. Maharashtra and Karnataka dominate in Sugarcane and Cotton.
+## ⚙️ Installation & Setup
 
-3. Correlation Insights
+**1. Clone the repository**
 
-. Rice–Wheat correlation: 0.82 (strong)
+```bash
+git clone https://github.com/coder-priyanka01/Indian-crop-production-analysis-project.git
+```
 
-. Sugarcane–Cotton correlation: mild positive
+**2. Navigate to the project folder**
 
-. Maize shows weak correlation with other crops
+```bash
+cd Indian-crop-production-analysis-project
+```
 
-4. Variance Insights
+**3. Install required libraries**
 
-. High variance in Rice & Wheat — uneven production concentration.
+```bash
+pip install pandas numpy matplotlib seaborn jupyter
+```
 
-. Low variance in Pulses — balanced distribution across states.
+**4. Launch Jupyter Notebook**
 
-5. Conclusion
+```bash
+jupyter notebook
+```
 
-. Rice and Wheat remain central to India’s agriculture, but long-term sustainability requires crop diversification and modern data-driven planning.
+Open `CropData.ipynb` to explore the complete analysis.
 
-📈 Visualization
+## 🌱 Project Applications
 
-. Interactive Power BI dashboards for crop-wise and year-wise insights.
+- Agricultural data analysis and reporting.
+- Understanding regional crop production patterns.
+- Historical agricultural trend analysis.
+- Supporting data-driven agricultural planning.
+- Exploring crop diversification and production variations.
 
-. Matplotlib & Seaborn charts:
+## 👩‍💻 Author
 
-. Heatmaps for crop correlations
+**Priyanka Kumari**
 
-. Trend lines for yearly production
+Data Analyst | Python | SQL | Data Visualization
 
-. Distribution plots for yield comparison
-
-🧠 Key Learnings
-
-. Importance of data cleaning and statistical analysis before visualization.
-
-. Practical experience with NumPy, Pandas, and SQL integration.
-
-. Developed strong understanding of real-world data sets.
-
-🚀 Future Scope
-
-. Future projects will focus on predictive analytics, data visualization, and data-driven decision making using Python and SQL.
-
-. I plan to continue working on real-world datasets related to agriculture, environment, sustainability and etc.
-
-👩‍💻 Author: 
-Priyanka
-
-Data Scientist | Python & SQL Enthusiast | Data Visualization Learner
+[GitHub](https://github.com/coder-priyanka01)
